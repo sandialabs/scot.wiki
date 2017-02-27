@@ -5,7 +5,7 @@ After installing SCOT, the next step is actually getting it to receive alerts fr
 1. Use the the REST API to pump JSON into SCOT.
 2. Send E-mail messages to an account that SCOT can access.
 
-Method 1, REST API, is by far the easiest, but may not be possible for detection systems.  Method 2, E-mail, is supported by most detection systems, but will require more work for you on the backend.  The E-mail system also has the benefits of "store-and-forward" architecture that is very resilient.  In other words, if you are upgrading the SCOT server or encounter a hardware failure, the e-mail infrastructure will "queue" up the incoming alerts for you and will not lose data.  Please note that if you choose to use E-mail, you will need to have confidence in your e-mail infrastructure from a security and reliability point of view.  Finally, you can mix and match the methods if you desire.
+Method 1, REST API, is by far the easiest, but may not be possible for all detection systems.  Method 2, E-mail, is supported by most detection systems, but will require more work for you on the backend.  The E-mail system also has the benefits of "store-and-forward" architecture that is very resilient.  In other words, if you are upgrading the SCOT server or encounter a hardware failure, the e-mail infrastructure will "queue" up the incoming alerts for you and will not lose data.  Please note that if you choose to use E-mail, you will need to have confidence in your e-mail infrastructure from a security and reliability point of view.  Finally, you can mix and match the methods if you desire.
 
 ## REST API
 

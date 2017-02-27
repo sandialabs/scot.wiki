@@ -1,1 +1,1 @@
-Welcome to the no wiki!
+Welcome to the SCOT Wiki.

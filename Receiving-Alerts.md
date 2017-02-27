@@ -11,17 +11,17 @@ Method 1, REST API, is by far the easiest, but may not be possible for all detec
 
 Here is a Curl example of how to create an Alertgroup.  (See documentation for Alert vs Alertgroup distinction)
 
-> curl -X POST https://example.name.tld/scot/api/v2/alertgroup  -d'{
->     "message_id": "32characterMessageId",
->     "subject": "Detectotron3k Alert: Bad Stuff Found",
->     "data": [
->         { "column1name": "row1column1value", "column2name": "row1column2value" },
->         { "column1name": "row2column1value", "column2name": "row2column2value" }
->     ],
->     "tag": [ "your", "tags", "here" ],
->     "source": [ "detectotron3k", "ids" ],
->     "columns": [ "column1name", "column2name" ]
-> }'
+    curl -X POST https://example.name.tld/scot/api/v2/alertgroup  -d'{
+        "message_id": "32characterMessageId",
+        "subject": "Detectotron3k Alert: Bad Stuff Found",
+        "data": [
+            { "column1name": "row1column1value", "column2name": "row1column2value" },
+            { "column1name": "row2column1value", "column2name": "row2column2value" }
+        ],
+        "tag": [ "your", "tags", "here" ],
+        "source": [ "detectotron3k", "ids" ],
+         "columns": [ "column1name", "column2name" ]
+    }'
 
 This command will create an alertgroup in SCOT that consists of two alerts.  The alertgroup will appear in the "Alert" section of the SCOT UI.  When you click upon the alertgroup, the two rows from the "data" attribute, will appear in the detail window of the SCOT UI.
 

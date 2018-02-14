@@ -41,7 +41,7 @@ Larger installations
 
 5.  Begin the install:
 
-./install.sh 2>&1 | tee ../scot.install.log
+`./install.sh 2>&1 | tee ../scot.install.log`
 
 Go get a cup of coffee and possibly a sandwich.  The installer will download and install all dependencies for SCOT.  At the end of the install, you will be asked for a password for the admin account.  This is a local, SCOT only account that will allow administrator access while you configure your installation.
 

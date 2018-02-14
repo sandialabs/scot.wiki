@@ -37,6 +37,7 @@ Larger installations
 4.  Make sure http_proxy and https_proxy are set if needed:
 
 `export http_proxy=http://your.proxy.domain.com:80`
+
 `export https_proxy=https://your.proxy.domain.com:81`
 
 5.  Begin the install:

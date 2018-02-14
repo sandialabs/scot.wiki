@@ -34,5 +34,16 @@ Larger installations
 
 `sudo -E bash`
  
+4.  Make sure http_proxy and https_proxy are set if needed:
 
+`export http_proxy=http://your.proxy.domain.com:80`
+`export https_proxy=https://your.proxy.domain.com:81`
+
+5.  Begin the install:
+
+./install.sh 2>&1 | tee ../scot.install.log
+
+Go get a cup of coffee and possibly a sandwich.  The installer will download and install all dependencies for SCOT.  At the end of the install, you will be asked for a password for the admin account.  This is a local, SCOT only account that will allow administrator access while you configure your installation.
+
+At the completion of the install, the instal script will output the status of the various SCOT services.  If any failed to start, please see [Troubleshooting](https://github.com/sandialabs/scot/wiki/troubleshooting)
 
